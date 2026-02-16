@@ -1,0 +1,9 @@
+streamlit
+openai
+python-dotenv
+pymupdf
+pandas
+pillow
+watchdog
+gspread
+oauth2client
